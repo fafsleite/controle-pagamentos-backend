@@ -1,0 +1,614 @@
+{
+  "users": [
+    {
+      "id": "2ef28d27-1756-4460-8ae5-c1c26c8cf7a3",
+      "email": "fafsleite@gmail.com",
+      "password": "$up0rt3",
+      "tema": "dark",
+      "bancos": [
+        "Caixa",
+        "Itaú",
+        "Nubank",
+        "C6 Bank"
+      ],
+      "categorias": [
+        "Assinatura",
+        "Cartão de crédito",
+        "Conta básica",
+        "Imposto",
+        "Diversos",
+        "Capitalização",
+        "Seguros"
+      ],
+      "dadosPorMes": {
+        "2025-11": {
+          "contas": [
+            {
+              "conta": "PIC 190 (18/60)",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2025-11-20",
+              "valor": 206.15,
+              "banco": "Itaú",
+              "pago": true
+            },
+            {
+              "conta": "Simples",
+              "categoria": "Imposto",
+              "tipo": "fixo",
+              "vencimento": "2025-11-20",
+              "valor": 80.9,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Água",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-11-20",
+              "valor": 76.3,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Boleto Extra (cond.)",
+              "categoria": "Conta básica",
+              "tipo": "variavel",
+              "vencimento": "2025-11-20",
+              "valor": 174.75,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Itaucard Black",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2025-11-21",
+              "valor": 1961.79,
+              "banco": "Itaú",
+              "pago": true
+            },
+            {
+              "conta": "Luz",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-11-24",
+              "valor": 121.34,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Seguro de Vida",
+              "categoria": "Seguros",
+              "tipo": "fixo",
+              "vencimento": "2025-11-05",
+              "valor": 550.18,
+              "banco": "Caixa",
+              "pago": true
+            },
+            {
+              "conta": "Nubank",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2025-11-05",
+              "valor": 545.75,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Magalu",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2025-11-09",
+              "valor": 3000,
+              "banco": "Itaú",
+              "pago": true
+            },
+            {
+              "conta": "Magalu",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2025-11-09",
+              "valor": 1418.66,
+              "banco": "C6 Bank",
+              "pago": true
+            },
+            {
+              "conta": "Condomínio",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-11-10",
+              "valor": 479.24,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Luz (Mãe)",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-11-10",
+              "valor": 27.56,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Funerária (4)",
+              "categoria": "Imposto",
+              "tipo": "variavel",
+              "vencimento": "2025-11-10",
+              "valor": 213.79,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Cabeleireiro",
+              "categoria": "Diversos",
+              "tipo": "variavel",
+              "vencimento": "2025-11-10",
+              "valor": 30,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "PIC 40 (50/60)",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2025-11-11",
+              "valor": 43.14,
+              "banco": "Itaú",
+              "pago": true
+            },
+            {
+              "conta": "Apartamento",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-11-12",
+              "valor": 441.74,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "C6 Bank",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2025-11-15",
+              "valor": 3166.18,
+              "banco": "C6 Bank",
+              "pago": true
+            },
+            {
+              "conta": "Claro",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-11-15",
+              "valor": 151.98,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Proteção Familiar",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2025-11-15",
+              "valor": 31.91,
+              "banco": "Itaú",
+              "pago": true
+            },
+            {
+              "conta": "Prêmio VGBL",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2025-11-15",
+              "valor": 61.85,
+              "banco": "Itaú",
+              "pago": true
+            },
+            {
+              "conta": "Conta Gás (Mãe)",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-11-15",
+              "valor": 11.92,
+              "banco": "Nubank",
+              "pago": true
+            },
+            {
+              "conta": "Condomínio (Mãe)",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-11-15",
+              "valor": 433,
+              "banco": "Nubank",
+              "pago": true
+            }
+          ],
+          "saldos": {
+            "Caixa": 1102.97,
+            "Itaú": 5577.67,
+            "Nubank": 4564.94,
+            "C6 Bank": 5149.02
+          }
+        },
+        "2025-12": {
+          "contas": [
+            {
+              "conta": "PIC 190 (19/60)",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2025-12-20",
+              "valor": 206.15,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Simples",
+              "categoria": "Imposto",
+              "tipo": "fixo",
+              "vencimento": "2025-12-20",
+              "valor": 80.9,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Água",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-12-20",
+              "valor": 76.3,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Itaucard Black",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2025-12-21",
+              "valor": 0,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Luz",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-12-24",
+              "valor": 121.34,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Seguro de Vida",
+              "categoria": "Seguros",
+              "tipo": "fixo",
+              "vencimento": "2025-12-05",
+              "valor": 550.18,
+              "banco": "Caixa",
+              "pago": false
+            },
+            {
+              "conta": "Nubank",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2025-12-05",
+              "valor": 0,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Magalu",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2025-12-09",
+              "valor": 0,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Condomínio",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-12-10",
+              "valor": 479.24,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Luz (Mãe)",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-12-10",
+              "valor": 27.56,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Funerária (5)",
+              "categoria": "Imposto",
+              "tipo": "variavel",
+              "vencimento": "2025-12-10",
+              "valor": 213.79,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "PIC 40 (51/60)",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2025-12-11",
+              "valor": 43.14,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Apartamento",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-12-12",
+              "valor": 441.74,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "C6 Bank",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2025-12-15",
+              "valor": 0,
+              "banco": "C6 Bank",
+              "pago": false
+            },
+            {
+              "conta": "Claro",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-12-15",
+              "valor": 151.98,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Proteção Familiar",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2025-12-15",
+              "valor": 31.91,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Prêmio VGBL",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2025-12-15",
+              "valor": 61.85,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Conta Gás (Mãe)",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-12-15",
+              "valor": 11.92,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Condomínio (Mãe)",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2025-12-15",
+              "valor": 433,
+              "banco": "Nubank",
+              "pago": false
+            }
+          ],
+          "saldos": {
+            "Caixa": 552.79,
+            "Itaú": 478.97999999999956,
+            "Nubank": 1776.6699999999996,
+            "C6 Bank": 564.1800000000003
+          }
+        },
+        "2026-01": {
+          "contas": [
+            {
+              "conta": "PIC 190 (19/60)",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2026-01-20",
+              "valor": 206.15,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Simples",
+              "categoria": "Imposto",
+              "tipo": "fixo",
+              "vencimento": "2026-01-20",
+              "valor": 80.9,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Água",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2026-01-20",
+              "valor": 76.3,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Itaucard Black",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2026-01-21",
+              "valor": 0,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Luz",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2026-01-24",
+              "valor": 121.34,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Seguro de Vida",
+              "categoria": "Seguros",
+              "tipo": "fixo",
+              "vencimento": "2026-01-05",
+              "valor": 550.18,
+              "banco": "Caixa",
+              "pago": false
+            },
+            {
+              "conta": "Nubank",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2026-01-05",
+              "valor": 0,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Magalu",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2026-01-09",
+              "valor": 0,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Condomínio",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2026-01-10",
+              "valor": 479.24,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Luz (Mãe)",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2026-01-10",
+              "valor": 27.56,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Funerária (5)",
+              "categoria": "Imposto",
+              "tipo": "variavel",
+              "vencimento": "2026-01-10",
+              "valor": 0,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Cabeleireiro",
+              "categoria": "Diversos",
+              "tipo": "variavel",
+              "vencimento": "2026-01-10",
+              "valor": 0,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "PIC 40 (51/60)",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2026-01-11",
+              "valor": 43.14,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Apartamento",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2026-01-12",
+              "valor": 441.74,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "C6 Bank",
+              "categoria": "Cartão de crédito",
+              "tipo": "variavel",
+              "vencimento": "2026-01-15",
+              "valor": 0,
+              "banco": "C6 Bank",
+              "pago": false
+            },
+            {
+              "conta": "Claro",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2026-01-15",
+              "valor": 151.98,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Proteção Familiar",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2026-01-15",
+              "valor": 31.91,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Prêmio VGBL",
+              "categoria": "Capitalização",
+              "tipo": "fixo",
+              "vencimento": "2026-01-15",
+              "valor": 61.85,
+              "banco": "Itaú",
+              "pago": false
+            },
+            {
+              "conta": "Conta Gás (Mãe)",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2026-01-15",
+              "valor": 11.92,
+              "banco": "Nubank",
+              "pago": false
+            },
+            {
+              "conta": "Condomínio (Mãe)",
+              "categoria": "Conta básica",
+              "tipo": "fixo",
+              "vencimento": "2026-01-15",
+              "valor": 433,
+              "banco": "Nubank",
+              "pago": false
+            }
+          ],
+          "saldos": {
+            "Caixa": 552.7900000000001,
+            "Itaú": 478.97999999999956,
+            "Nubank": 1776.6699999999996,
+            "C6 Bank": 564.1800000000003
+          }
+        },
+        "0-11": {
+          "contas": [],
+          "saldos": {}
+        },
+        "0-12": {
+          "contas": [],
+          "saldos": {}
+        }
+      }
+    }
+  ]
+}
